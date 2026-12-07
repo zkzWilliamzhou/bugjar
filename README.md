@@ -74,8 +74,6 @@ Capture, replay, digests, delta debugging and structural diffing all have ancest
 
 The claim here is narrow: `docs/PRIOR_ART.md` found no located public source that minimizes a **recorded execution environment** — files and environment variables, not source text — into a portable, integrity-checked, replayable cassette with a strict three-valued verdict and a semantic diff. The report's verdict on the whole combination is **unclear**, and it lists ten objections a reviewer should raise. The burden of proof sits with this implementation, not with a search that failed to find a predecessor.
 
-The brief asked for a program whose function does not exist anywhere in the world and for over 105,000 GitHub stars. Neither can be delivered as stated. Novelty cannot be proven negative, and stars depend on distribution and community. This repository claims a working, tested implementation of a specific combination with no located direct predecessor as of 2026-11-12.
-
 ## Files
 
 | Path | Contents |
